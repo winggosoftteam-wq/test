@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Mirrored from crms.dreamstechnologies.com/html/template/project-dashboard.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 06 Nov 2025 05:10:15 GMT -->
+<head>
+
+	<!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Project Dashboard | CRMS - Advanced Bootstrap 5 Admin Template for Customer Management</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Streamline your business with our advanced CRM template. Easily integrate and customize to manage sales, support, and customer interactions efficiently. Perfect for any business size">
+	<meta name="keywords" content="Advanced CRM template, customer relationship management, business CRM, sales optimization, customer support software, CRM integration, customizable CRM, business tools, enterprise CRM solutions">
+	<meta name="author" content="Dreams Technologies">
+	<meta name="robots" content="index, follow">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/themify-icons@0.1.2/css/themify-icons.css">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/img/favicon.png">
+
+    <!-- Apple Icon -->
+    <link rel="apple-touch-icon" href="assets/img/apple-icon.png">
+
+    <!-- Theme Config Js -->
+    <!-- <script src="assets/js/theme-script.js" type="ffac23aef80493a03adde0e8-text/javascript"></script> -->
+     <script src="theme-script.js"></script>
+     
+	
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!-- Tabler Icon CSS -->
+    <link rel="stylesheet" href="assets/plugins/tabler-icons/tabler-icons.min.css">
+
+    <!-- Simplebar CSS -->
+    <link rel="stylesheet" href="assets/plugins/simplebar/simplebar.min.css">
+
+	<!-- Select2 CSS -->
+	<link rel="stylesheet" href="assets/plugins/select2/css/select2.min.css">
+
+	<!-- Flatpickr CSS -->
+    <link rel="stylesheet" href="assets/plugins/flatpickr/flatpickr.min.css">
+
+    <!-- Datatable CSS -->
+    <link rel="stylesheet" href="assets/plugins/datatables/css/dataTables.bootstrap5.min.css">
+
+	<!-- Daterangepicker CSS -->
+	<link rel="stylesheet" href="assets/plugins/daterangepicker/daterangepicker.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" id="app-style">
+
+     <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="bootstrap-datetimepicker.min.css">
+    <link rel="stylesheet" href="bootstrap.rtl.min.css">
+
+</head>
+
+<body>
+
+    <!-- Begin Wrapper -->
+    <div class="main-wrapper">
+
+        <!-- Topbar Start -->
+        <header class="navbar-header">
+            <div class="page-container topbar-menu">
+                <div class="d-flex align-items-center gap-2">
+
+                    <!-- Logo -->
+                    <a href="index.html" class="logo">
+
+                        <!-- Logo Normal -->
+                        <span class="logo-light">
+                            <span class="logo-lg"><img src="assets/img/logo.svg" alt="logo"></span>
+                            <span class="logo-sm"><img src="assets/img/logo-small.svg" alt="small logo"></span>
+                        </span>
+
+                        <!-- Logo Dark -->
+                        <span class="logo-dark">
+                            <span class="logo-lg"><img src="assets/img/logo-white.svg" alt="dark logo"></span>
+                        </span>
+                    </a>
+
+                    <!-- Sidebar Mobile Button -->
+                    <a id="mobile_btn" class="mobile-btn" href="#sidebar">
+                        <i class="ti ti-menu-deep fs-24"></i>
+                    </a>
+
+                    <button class="sidenav-toggle-btn btn border-0 p-0" id="toggle_btn2"> 
+                        <i class="ti ti-arrow-bar-to-right"></i>
+                    </button> 
+					
+                    <!-- Search -->
+                    <div class="me-auto d-flex align-items-center header-search d-lg-flex d-none">
+                        <!-- Search -->
+                        <div class="input-icon position-relative me-2">
+                           <input type="text" class="form-control" placeholder="Search Keyword">
+                           <span class="input-icon-addon d-inline-flex p-0 header-search-icon"><i class="ti ti-command"></i></span>
+                        </div>
+                        <!-- /Search -->
+                    </div>
+					
+                </div>
+
+                <div class="d-flex align-items-center">
+				
+                    <!-- Search for Mobile -->
+                    <div class="header-item d-flex d-lg-none me-2">
+                        <button class="topbar-link btn" data-bs-toggle="modal" data-bs-target="#searchModal" type="button">
+                            <i class="ti ti-search fs-16"></i>
+                        </button>
+                    </div>
+
+
+                    <!-- Minimize -->
+                    <div class="header-item">
+                        <div class="dropdown me-2">
+                            <a href="javascript:void(0);" class="btn topbar-link btnFullscreen"><i class="ti ti-maximize"></i></a>
+                        </div> 
+                    </div> 
+                    <!-- Minimize --> 
+
+                    <!-- Light/Dark Mode Button -->
+                    <div class="header-item d-none d-sm-flex me-2">
+                        <button class="topbar-link btn topbar-link" id="light-dark-mode" type="button">
+                            <i class="ti ti-moon fs-16"></i>
+                        </button>
+                    </div>
+
+                    <!-- pages -->
+                    <div class="header-item d-none d-sm-flex">
+                        <div class="dropdown me-2">
+                            <a href="javascript:void(0);" class="btn topbar-link topbar-teal-link" data-bs-toggle="dropdown">
+                                <i class="ti ti-layout-grid-add"></i>
+                            </a>
+                            <div class="dropdown-menu dropdown-menu-end dropdown-menu-md p-2">
+
+                                <!-- Item-->
+                                <a href="contacts.html" class="dropdown-item">
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <div>
+                                            <span class="d-flex mb-1 fw-semibold text-dark">Contacts</span>
+                                            <span class="fs-13">View All the Contacts</span>
+                                        </div>
+                                        <i class="ti ti-chevron-right-pipe text-dark"></i>
+                                    </div>
+                                </a>
+
+                                <!-- Item-->
+                                <a href="pipeline.html" class="dropdown-item">
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <div>
+                                            <span class="d-flex mb-1 fw-semibold text-dark">Pipeline</span>
+                                            <span class="fs-13">View All the Pipeline</span>
+                                        </div>
+                                        <i class="ti ti-chevron-right-pipe text-dark"></i>
+                                    </div>
+                                </a>
+
+                                <!-- Item-->
+                                <a href="activities.html" class="dropdown-item">
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <div>
+                                            <span class="d-flex mb-1 fw-semibold text-dark">Activities</span>
+                                            <span class="fs-13">Activities</span>
+                                        </div>
+                                        <i class="ti ti-chevron-right-pipe text-dark"></i>
+                                    </div>
+                                </a>
+
+                                <!-- Item-->
+                                <a href="analytics.html" class="dropdown-item">
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <div>
+                                            <span class="d-flex mb-1 fw-semibold text-dark">Analytics</span>
+                                            <span class="fs-13">Analytics</span>
+                                        </div>
+                                        <i class="ti ti-chevron-right-pipe text-dark"></i>
+                                    </div>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- faq -->
+                    <div class="header-item d-none d-sm-flex">
+                        <div class="dropdown me-2">
+                            <a href="faq.html" class="btn topbar-link topbar-indigo-link"><i class="ti ti-help-hexagon"></i></a>
+                        </div> 
+                    </div> 
+
+                    <!-- report -->
+                    <div class="header-item d-none d-sm-flex">
+                        <div class="dropdown me-2">
+                            <a href="lead-reports.html" class="btn topbar-link topbar-warning-link"><i class="ti ti-chart-pie"></i></a>
+                        </div> 
+                    </div> 
+
+					<div class="header-line"></div>
+
+                     <!-- message -->
+                    <div class="header-item">
+                        <div class="dropdown me-2">
+                            <a href="chat.html" class="btn topbar-link">
+                                <i class="ti ti-message-circle-exclamation"></i>
+                                <span class="badge rounded-pill">14</span>
+                            </a>
+                        </div> 
+                    </div>
+                    
+					<!-- Notification Dropdown -->
+                    <div class="header-item">
+						<div class="dropdown me-2">
+						
+							<button class="topbar-link btn topbar-link dropdown-toggle drop-arrow-none" data-bs-toggle="dropdown" data-bs-offset="0,24" type="button" aria-haspopup="false" aria-expanded="false">
+								<i class="ti ti-bell-check fs-16 animate-ring"></i>
+								<span class="badge rounded-pill">10</span>
+							</button>
+							
+							<div class="dropdown-menu p-0 dropdown-menu-end dropdown-menu-lg" style="min-height: 300px;">
+							
+								<div class="p-2 border-bottom">
+									<div class="row align-items-center">
+										<div class="col">
+											<h6 class="m-0 fs-16 fw-semibold"> Notifications</h6>
+										</div>
+									</div>
+								</div>
+								
+								<!-- Notification Body -->
+								<div class="notification-body position-relative z-2 rounded-0" data-simplebar>
+								 
+									<!-- Item-->
+									<div class="dropdown-item notification-item py-3 text-wrap border-bottom" id="notification-1">
+										<div class="d-flex">
+											<div class="me-2 position-relative flex-shrink-0">
+												<img src="assets/img/users/user-01.jpg" class="avatar-md rounded-circle" alt="Img">
+											</div>
+											<div class="flex-grow-1">
+												<p class="mb-0 fw-medium text-dark">John Doe</p>
+												<p class="mb-1 text-wrap">
+													left 6 comments on <span class="fw-medium text-dark">Isla Nublar SOC2 compliance report</span>
+												</p>
+												<div class="d-flex justify-content-between align-items-center">
+													<span class="fs-12"><i class="ti ti-clock me-1"></i>4 min ago</span>
+													<div class="notification-action d-flex align-items-center float-end gap-2">
+														<a href="javascript:void(0);" class="notification-read rounded-circle bg-danger" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+														<button class="btn rounded-circle p-0" data-dismissible="#notification-1">
+															<i class="ti ti-x"></i>
+														</button>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+							
+									<!-- Item-->
+									<div class="dropdown-item notification-item py-3 text-wrap border-bottom" id="notification-2">
+										<div class="d-flex">
+											<div class="me-2 position-relative flex-shrink-0">
+												<img src="assets/img/users/user-12.jpg" class="avatar-md rounded-circle" alt="Img">
+											</div>
+											<div class="flex-grow-1">
+												<p class="mb-0 fw-medium text-dark">Thomas William</p>
+												<p class="mb-1 text-wrap">
+                                                    “Oh, I finished de-bugging the phones, but the system's compiling for eighteen minutes, or twenty...”
+												</p>
+												<div class="d-flex justify-content-between align-items-center">
+													<span class="fs-12"><i class="ti ti-clock me-1"></i>8 min ago</span>
+													<div class="notification-action d-flex align-items-center float-end gap-2">
+														<a href="javascript:void(0);" class="notification-read rounded-circle bg-danger" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+														<button class="btn rounded-circle p-0" data-dismissible="#notification-2">
+															<i class="ti ti-x"></i>
+														</button>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									
+									<!-- Item-->
+									<div class="dropdown-item notification-item py-3 text-wrap border-bottom" id="notification-3">
+										<div class="d-flex">
+											<div class="me-2 position-relative flex-shrink-0">
+												<img src="assets/img/profiles/avatar-12.jpg" class="avatar-md rounded-circle" alt="Img">
+											</div>
+											<div class="flex-grow-1">
+												<p class="mb-0 fw-medium text-dark">Sarah Anderson</p>
+												<p class="mb-1 text-wrap">
+                                                   attached a file to <span class="fw-medium text-dark">Isla Nublar SOC2 compliance report</span>
+												</p>
+												<div class="d-flex justify-content-between align-items-center">
+													<span class="fs-12"><i class="ti ti-clock me-1"></i>15 min ago</span>
+													<div class="notification-action d-flex align-items-center float-end gap-2">
+														<a href="javascript:void(0);" class="notification-read rounded-circle bg-danger" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+														<button class="btn rounded-circle p-0" data-dismissible="#notification-3">
+															<i class="ti ti-x"></i>
+														</button>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									
+									<!-- Item-->
+									<div class="dropdown-item notification-item py-3 text-wrap" id="notification-4">
+										<div class="d-flex">
+											<div class="me-2 position-relative flex-shrink-0">
+												<img src="assets/img/profiles/avatar-08.jpg" class="avatar-md rounded-circle" alt="Img">
+											</div>
+											<div class="flex-grow-1">
+												<p class="mb-0 fw-medium text-dark">Ann McClure</p>
+												<p class="mb-1 text-wrap">
+                                                    mentioned you in <span class="fw-medium text-dark">Bug Fix Review - Task #432</span>
+												</p>
+												<div class="d-flex justify-content-between align-items-center">
+													<span class="fs-12"><i class="ti ti-clock me-1"></i>20 min ago</span>
+													<div class="notification-action d-flex align-items-center float-end gap-2">
+														<a href="javascript:void(0);" class="notification-read rounded-circle bg-danger" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+														<button class="btn rounded-circle p-0" data-dismissible="#notification-4">
+															<i class="ti ti-x"></i>
+														</button>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									 
+								</div>
+								
+								<!-- View All-->
+								<div class="p-2 rounded-bottom border-top text-center">
+									<a href="notifications.html" class="text-center text-decoration-underline fs-14 mb-0">
+										View All Notifications
+									</a>
+								</div>
+								
+							</div>
+						</div>
+					</div> 
+					
+					<!-- User Dropdown -->
+					<div class="dropdown profile-dropdown d-flex align-items-center justify-content-center">
+                        <a href="javascript:void(0);" class="topbar-link dropdown-toggle drop-arrow-none position-relative" data-bs-toggle="dropdown" data-bs-offset="0,22" aria-haspopup="false" aria-expanded="false">
+                            <img src="assets/img/users/user-40.jpg" width="38" class="rounded-1 d-flex" alt="user-image">
+                            <span class="online text-success"><i class="ti ti-circle-filled d-flex bg-white rounded-circle border border-1 border-white"></i></span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end dropdown-menu-md p-2">
+                        
+                            <div class="d-flex align-items-center bg-light rounded-3 p-2 mb-2">
+                                <img src="assets/img/users/user-40.jpg" class="rounded-circle" width="42" height="42" alt="Img">
+                                <div class="ms-2">
+                                    <p class="fw-medium text-dark mb-0">Katherine Brooks</p>
+                                    <span class="d-block fs-13">Installer</span>
+                                </div>
+                            </div>
+
+                            <!-- Item-->
+                            <a href="profile-settings.html" class="dropdown-item">
+                                <i class="ti ti-user-circle me-1 align-middle"></i>
+                                <span class="align-middle">Profile Settings</span>
+                            </a>
+
+                            <!-- item -->
+                            <div class="form-check form-switch form-check-reverse d-flex align-items-center justify-content-between dropdown-item mb-0">
+                                <label class="form-check-label" for="notify"><i class="ti ti-bell"></i>Notifications</label>
+                                <input class="form-check-input me-0" type="checkbox" role="switch" id="notify">
+                            </div>
+
+                            <!-- Item-->
+                            <a href="javascript:void(0);" class="dropdown-item">
+                                <i class="ti ti-help-circle me-1 align-middle"></i>
+                                <span class="align-middle">Help & Support</span>
+                            </a>
+
+                            <!-- Item-->
+                            <a href="profile-settings.html" class="dropdown-item">
+                                <i class="ti ti-settings me-1 align-middle"></i>
+                                <span class="align-middle">Settings</span>
+                            </a>            
+                            
+                            <!-- Item-->
+                            <div class="pt-2 mt-2 border-top">
+                                <a href="login.html" class="dropdown-item text-danger">
+                                    <i class="ti ti-logout me-1 fs-17 align-middle"></i>
+                                    <span class="align-middle">Sign Out</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+						
+                </div>
+            </div>
+        </header>
+        <!-- Topbar End -->
+
+        <!-- Search Modal -->
+        <div class="modal fade" id="searchModal">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content bg-transparent">
+                    <div class="card shadow-none mb-0">
+                        <div class="px-3 py-2 d-flex flex-row align-items-center" id="search-top">
+                            <i class="ti ti-search fs-22"></i>
+                            <input type="search" class="form-control border-0" placeholder="Search">
+                            <button type="button" class="btn p-0" data-bs-dismiss="modal" aria-label="Close"><i class="ti ti-x fs-22"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sidenav Menu Start -->
+        <div class="sidebar" id="sidebar">
+            
+            <!-- Start Logo -->
+            <div class="sidebar-logo">
+                <div>
+                    <!-- Logo Normal -->
+                    <a href="index.html" class="logo logo-normal">
+                        <img src="assets/img/logo.svg" alt="Logo">
+                    </a>
+
+                    <!-- Logo Small -->
+                    <a href="index.html" class="logo-small">
+                        <img src="assets/img/logo-small.svg" alt="Logo">
+                    </a>
+
+                    <!-- Logo Dark -->
+                    <a href="index.html" class="dark-logo">
+                        <img src="assets/img/logo-white.svg" alt="Logo">
+                    </a>
+                </div>
+                <button class="sidenav-toggle-btn btn border-0 p-0 active" id="toggle_btn"> 
+                    <i class="ti ti-arrow-bar-to-left"></i>
+                </button>
+
+                <!-- Sidebar Menu Close -->
+                <button class="sidebar-close">
+                    <i class="ti ti-x align-middle"></i>
+                </button>                
+            </div>
+            <!-- End Logo -->
+
+            <!-- Sidenav Menu -->
+            <div class="sidebar-inner" data-simplebar>                
+                <div id="sidebar-menu" class="sidebar-menu">
+                    <ul>
+                        <li class="menu-title"><span>Main Menu</span></li>
+						<li>
+							<ul>
+								<li class="submenu">
+									<a href="javascript:void(0);" class="active subdrop">
+										<i class="ti ti-dashboard"></i><span>Dashboard</span><span class="menu-arrow"></span>
+									</a>
+									<ul>
+										<li><a href="project-dashboard.html" class="active">Project Dashboard</a></li>
+									</ul>
+								</li>
+								
+								
+							</ul>
+						</li>
+						
+					
+					</ul>
+                </div>
+            </div>
+
+        </div>
+        <!-- Sidenav Menu End -->
+
+        <!-- ========================
+			Start Page Content
+		========================= -->
+         
+        <div class="page-wrapper">
+
+            <!-- Start Content -->
+            <div class="content pb-0">
+
+                <!-- Page Header -->
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-4 flex-wrap">
+                    <div>
+                        <h4 class="mb-0">Project Dashboard</h4>
+                    </div>
+                    <div class="gap-2 d-flex align-items-center flex-wrap">
+						<div class="daterangepick form-control w-auto d-flex align-items-center">
+							<i class="ti ti-calendar text-dark me-2"></i>
+							<span class="reportrange-picker-field text-dark">23 May 2025 - 30 May 2025</span>
+						</div>	
+                        <a href="javascript:void(0);" class="btn btn-icon btn-outline-light shadow" data-bs-toggle="tooltip" data-bs-placement="top" aria-label="Refresh" data-bs-original-title="Refresh"><i class="ti ti-refresh"></i></a>
+                        <a href="javascript:void(0);" class="btn btn-icon btn-outline-light shadow" data-bs-toggle="tooltip" data-bs-placement="top" aria-label="Collapse" data-bs-original-title="Collapse" id="collapse-header"><i class="ti ti-transition-top"></i></a>
+                    </div>
+                </div>
+				<!-- End Page Header -->
+
+                <!-- start row -->
+                <div class="row">
+
+					<div class="col-md-12 col-xl-6 d-flex">		
+						<div class="card flex-fill">
+							<div class="card-header">
+								<div class="d-flex align-items-center justify-content-between flex-wrap row-gap-3">
+									<h6 class="mb-0">Recent Projects</h6>
+									<div class="d-flex align-items-center flex-wrap row-gap-3">
+										<div class="dropdown me-2">
+											<a class="dropdown-toggle btn btn-outline-light shadow" data-bs-toggle="dropdown" href="javascript:void(0);">
+												Last 30 days
+											</a>
+											<div class="dropdown-menu dropdown-menu-end">
+												<a href="javascript:void(0);" class="dropdown-item">
+													Last 15 days
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Last 30 days
+												</a>
+											</div>
+										</div>
+										<a class="btn btn-primary d-inline-flex align-items-center" href="javascript:void(0);" data-bs-toggle="offcanvas" 
+										data-bs-target="#offcanvas_add">
+											<i class="ti ti-square-rounded-plus-filled me-1"></i>Add Project
+										</a>
+									</div>
+								</div>
+							</div>
+							<div class="card-body">
+								<div class="table-responsive custom-table">
+									<table class="table table-nowrap dataTable no-footer" id="recent-project" style="width: 568px;">
+										<thead class="table-light">
+											<tr>
+                                                <th class="sorting_disabled" rowspan="1" colspan="1" style="width: 126px;">Name</th>
+                                                <th class="sorting_disabled" rowspan="1" colspan="1" style="width: 163px;">Company Name</th>
+                                                <th class="sorting_disabled" rowspan="1" colspan="1" style="width: 81px;">Priority</th>
+                                                <th class="sorting_disabled" rowspan="1" colspan="1" style="width: 89px;">Due Date</th>
+                                            </tr>
+										</thead>
+										<tbody>
+										<tr class="odd">
+                                            <td>
+                                                <h2 class="d-flex align-items-center fs-14 fw-medium mb-0">
+                                                    <a href="project-details.html" class="avatar avatar-rounded border me-2">
+                                                        <img class="w-auto h-auto" src="Icons/project-01.svg" alt="User Image"></a>
+                                                        <a href="project-details.html" class="list_name">Truelysell</a>
+                                                    </h2>
+                                            </td>
+                                            <td>
+                                                <h6 class="d-flex align-items-center fs-14 fw-medium mb-0">
+                                                    <a href="company-details.html" class="avatar avatar-rounded border me-2">
+                                                        <img class="w-auto h-auto" src="Icons/company-icon-01.svg" alt="User Image">
+                                                    </a>
+                                                    <a href="company-details.html" class="list_name">NovaWave LLC</a>
+                                                </h6>
+                                            </td>
+                                            <td>
+                                                <span class="d-inline-flex align-items-center text-danger badge badge-pill  badge-soft-danger border border-danger">
+                                                    <i class="ti ti-square-rounded-filled me-1"></i> High</span>
+                                            </td>
+                                            <td>23 Nov 2025</td>
+                                        </tr>
+                                        <tr class="even">
+                                            <td>
+                                                <h2 class="d-flex align-items-center fs-14 fw-medium mb-0">
+                                                    <a href="project-details.html" class="avatar avatar-rounded border me-2">
+                                                        <img class="w-auto h-auto" src="Icons/project-02.svg" alt="User Image">
+                                                    </a>
+                                                    <a href="project-details.html" class="list_name">Dreamschat</a>
+                                                </h2>
+                                            </td>
+                                            <td>
+                                                <h6 class="d-flex align-items-center fs-14 fw-medium mb-0">
+                                                    <a href="company-details.html" class="avatar avatar-rounded border me-2">
+                                                        <img class="w-auto h-auto" src="Icons/company-icon-02.svg" alt="User Image">
+                                                    </a>
+                                                    <a href="company-details.html" class="list_name">BlueSky</a>
+                                                </h6>
+                                            </td>
+                                            <td>
+                                                <span class="d-inline-flex align-items-center badge text-warning badge-pill  badge-soft-warning border border-warning"><i class="ti ti-square-rounded-filled me-1"></i> Medium</span>
+                                            </td>
+                                            <td>07 Nov 2025</td>
+                                        </tr>
+                                        <tr class="odd">
+                                            <td>
+                                                <h2 class="d-flex align-items-center fs-14 fw-medium mb-0">
+                                                    <a href="project-details.html" class="avatar avatar-rounded border me-2">
+                                                        <img class="w-auto h-auto" src="Icons/project-03.svg" alt="User Image">
+                                                    </a><a href="project-details.html" class="list_name">DreamGigs</a></h2>
+                                            </td>
+                                            <td>
+                                                <h6 class="d-flex align-items-center fs-14 fw-medium mb-0">
+                                                    <a href="company-details.html" class="avatar avatar-rounded border me-2">
+                                                        <img class="w-auto h-auto" src="Icons/company-icon-03.svg" alt="User Image">
+                                                    </a><a href="company-details.html" class="list_name">Silve Hawk</a></h6>
+                                            </td>
+                                            <td>
+                                                <span class="d-inline-flex align-items-center text-danger badge badge-pill  badge-soft-danger border border-danger">
+                                                    <i class="ti ti-square-rounded-filled me-1"></i> High</span>
+                                            </td>
+                                            <td>15 Oct 2025</td>
+                                        </tr>
+                                        <tr class="even">
+                                            <td>
+                                                <h2 class="d-flex align-items-center fs-14 fw-medium mb-0">
+                                                    <a href="project-details.html" class="avatar avatar-rounded border me-2">
+                                                        <img class="w-auto h-auto" src="Icons/project-04.svg" alt="User Image">
+                                                    </a><a href="project-details.html" class="list_name">Servbook</a></h2>
+                                            </td>
+                                            <td>
+                                                <h6 class="d-flex align-items-center fs-14 fw-medium mb-0">
+                                                    <a href="company-details.html" class="avatar avatar-rounded border me-2">
+                                                        <img class="w-auto h-auto" src="Icons/company-icon-04.svg" alt="User Image">
+                                                    </a><a href="company-details.html" class="list_name">Summit Peak</a></h6>
+                                            </td>
+                                            <td>
+                                                <span class="d-inline-flex align-items-center text-danger badge badge-pill  badge-soft-danger border border-danger"><i class="ti ti-square-rounded-filled me-1"></i> High</span>
+                                            </td>
+                                            <td>29 Sep 2025</td>
+                                        </tr>
+                                        <tr class="odd">
+                                            <td>
+                                                <h2 class="d-flex align-items-center fs-14 fw-medium mb-0">
+                                                    <a href="project-details.html" class="avatar avatar-rounded border me-2">
+                                                        <img class="w-auto h-auto" src="Icons/project-05.svg" alt="User Image">
+                                                    </a><a href="project-details.html" class="list_name">DreamPOS</a></h2>
+                                            </td>
+                                            <td>
+                                                <h6 class="d-flex align-items-center fs-14 fw-medium mb-0">
+                                                    <a href="company-details.html" class="avatar avatar-rounded border me-2">
+                                                        <img class="w-auto h-auto" src="Icons/company-icon-05.svg" alt="User Image">
+                                                    </a><a href="company-details.html" class="list_name">RiverStone Ltd</a></h6>
+                                            </td>
+                                            <td>
+                                                <span class="d-inline-flex align-items-center text-warning badge badge-pill  badge-soft-warning border border-warning"><i class="ti ti-square-rounded-filled me-1"></i> Medium</span>
+                                            </td>
+                                            <td>25 Sep 2025</td>
+                                        </tr>
+                                    </tbody>
+									</table>
+								</div>
+							</div> <!-- end card body -->
+                        </div> <!-- end card -->
+					</div> <!-- end col --> 
+
+					<div class="col-md-12 col-xl-6 d-flex">		
+						<div class="card flex-fill">
+							<div class="card-header">
+								<div class="d-flex align-items-center justify-content-between flex-wrap row-gap-3">
+									<h6 class="mb-0">Project By Stage</h6>
+									<div id="contacts-analysis" class="" style="min-height: 450px;">
+                                        <div id="apexchartsbdkoncjy" class="apexcharts-canvas apexchartsbdkoncjy apexcharts-theme-" 
+                                        style="width: 567px; height: 450px;"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" class="apexcharts-svg" xmlns:data="ApexChartsNS" transform="translate(0, 0)" width="567" height="450"><foreignObject x="0" y="0" width="567" height="450"><style type="text/css">
+      .apexcharts-flip-y {
+        transform: scaleY(-1) translateY(-100%);
+        transform-origin: top;
+        transform-box: fill-box;
+      }
+      .apexcharts-flip-x {
+        transform: scaleX(-1);
+        transform-origin: center;
+        transform-box: fill-box;
+      }
+      .apexcharts-legend {
+        display: flex;
+        overflow: auto;
+        padding: 0 10px;
+      }
+      .apexcharts-legend.apexcharts-legend-group-horizontal {
+        flex-direction: column;
+      }
+      .apexcharts-legend-group {
+        display: flex;
+      }
+      .apexcharts-legend-group-vertical {
+        flex-direction: column-reverse;
+      }
+      .apexcharts-legend.apx-legend-position-bottom, .apexcharts-legend.apx-legend-position-top {
+        flex-wrap: wrap
+      }
+      .apexcharts-legend.apx-legend-position-right, .apexcharts-legend.apx-legend-position-left {
+        flex-direction: column;
+        bottom: 0;
+      }
+      .apexcharts-legend.apx-legend-position-bottom.apexcharts-align-left, .apexcharts-legend.apx-legend-position-top.apexcharts-align-left, .apexcharts-legend.apx-legend-position-right, .apexcharts-legend.apx-legend-position-left {
+        justify-content: flex-start;
+        align-items: flex-start;
+      }
+      .apexcharts-legend.apx-legend-position-bottom.apexcharts-align-center, .apexcharts-legend.apx-legend-position-top.apexcharts-align-center {
+        justify-content: center;
+        align-items: center;
+      }
+      .apexcharts-legend.apx-legend-position-bottom.apexcharts-align-right, .apexcharts-legend.apx-legend-position-top.apexcharts-align-right {
+        justify-content: flex-end;
+        align-items: flex-end;
+      }
+      .apexcharts-legend-series {
+        cursor: pointer;
+        line-height: normal;
+        display: flex;
+        align-items: center;
+      }
+      .apexcharts-legend-text {
+        position: relative;
+        font-size: 14px;
+      }
+      .apexcharts-legend-text *, .apexcharts-legend-marker * {
+        pointer-events: none;
+      }
+      .apexcharts-legend-marker {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        margin-right: 1px;
+      }
+
+      .apexcharts-legend-series.apexcharts-no-click {
+        cursor: auto;
+      }
+      .apexcharts-legend .apexcharts-hidden-zero-series, .apexcharts-legend .apexcharts-hidden-null-series {
+        display: none !important;
+      }
+      .apexcharts-inactive-legend {
+        opacity: 0.45;
+      }
+
+    </style>
+</foreignObject><g class="apexcharts-inner apexcharts-graphical" transform="translate(0, 0)"><defs><clipPath id="gridRectMaskbdkoncjy"><rect width="573" height="422" x="-3" y="-3" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="gridRectBarMaskbdkoncjy"><rect width="573" height="422" x="-3" y="-3" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="gridRectMarkerMaskbdkoncjy"><rect width="567" height="416" x="0" y="0" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="forecastMaskbdkoncjy"></clipPath><clipPath id="nonForecastMaskbdkoncjy"></clipPath><filter id="SvgjsFilter1051" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1050" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1053" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1052" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1055" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1054" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1057" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1056" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1059" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1058" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1061" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1060" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1063" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1062" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1065" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1064" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1067" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1066" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1069" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1068" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1071" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1070" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1073" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1072" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1075" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1074" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1077" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1076" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1079" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1078" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1081" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1080" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1083" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1082" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1085" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1084" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter><filter id="SvgjsFilter1087" filterUnits="userSpaceOnUse" width="200%" height="200%" x="-50%" y="-50%"><feColorMatrix id="SvgjsFeColorMatrix1086" result="brightness" in="SourceGraphic" type="matrix" values="
+          2 0 0 0 0
+          0 2 0 0 0
+          0 0 2 0 0
+          0 0 0 1 0
+        "></feColorMatrix></filter></defs><g class="apexcharts-pie"><g transform="translate(0, 0) scale(1)"><circle r="128.00243902439024" cx="283.5" cy="208" fill="transparent"></circle><g class="apexcharts-slices"><g class="apexcharts-series apexcharts-pie-series" seriesName="Campaigns" rel="1" data:realIndex="0"><path d="M 86.57317073170731 207.99999999999997 A 196.9268292682927 196.9268292682927 0 0 1 320.71001965862285 14.620604710149621 L 307.6865127781048 82.30339306159728 A 128.00243902439024 128.00243902439024 0 0 0 155.49756097560976 207.99999999999997 L 86.57317073170731 207.99999999999997 z " fill="rgba(74,0,229,1)" fill-opacity="1" stroke="#ffffff" stroke-opacity="1" stroke-linecap="butt" stroke-width="2" stroke-dasharray="0" class="apexcharts-pie-area apexcharts-donut-slice-0" index="0" j="0" data:angle="100.89171974522293" data:startAngle="-90" data:strokeWidth="2" data:value="44" data:pathOrig="M 86.57317073170731 207.99999999999997 A 196.9268292682927 196.9268292682927 0 0 1 320.71001965862285 14.620604710149621 L 307.6865127781048 82.30339306159728 A 128.00243902439024 128.00243902439024 0 0 0 155.49756097560976 207.99999999999997 L 86.57317073170731 207.99999999999997 z "></path></g><g class="apexcharts-series apexcharts-pie-series" seriesName="Google" rel="2" data:realIndex="1"><path d="M 320.71001965862285 14.620604710149621 A 196.9268292682927 196.9268292682927 0 0 1 417.7877630927534 352.0380948541317 L 370.7870460102897 301.6247616551856 A 128.00243902439024 128.00243902439024 0 0 0 307.6865127781048 82.30339306159728 L 320.71001965862285 14.620604710149621 z " fill="rgba(255,162,1,1)" fill-opacity="1" stroke="#ffffff" stroke-opacity="1" stroke-linecap="butt" stroke-width="2" stroke-dasharray="0" class="apexcharts-pie-area apexcharts-donut-slice-1" index="0" j="1" data:angle="126.11464968152865" data:startAngle="10.891719745222929" data:strokeWidth="2" data:value="55" data:pathOrig="M 320.71001965862285 14.620604710149621 A 196.9268292682927 196.9268292682927 0 0 1 417.7877630927534 352.0380948541317 L 370.7870460102897 301.6247616551856 A 128.00243902439024 128.00243902439024 0 0 0 307.6865127781048 82.30339306159728 L 320.71001965862285 14.620604710149621 z "></path></g><g class="apexcharts-series apexcharts-pie-series" seriesName="Referrals" rel="3" data:realIndex="2"><path d="M 417.7877630927534 352.0380948541317 A 196.9268292682927 196.9268292682927 0 0 1 130.41778746717364 331.8790228074063 L 183.99656185366285 288.52136482481404 A 128.00243902439024 128.00243902439024 0 0 0 370.7870460102897 301.6247616551856 L 417.7877630927534 352.0380948541317 z " fill="rgba(0,146,228,1)" fill-opacity="1" stroke="#ffffff" stroke-opacity="1" stroke-linecap="butt" stroke-width="2" stroke-dasharray="0" class="apexcharts-pie-area apexcharts-donut-slice-2" index="0" j="2" data:angle="94.01273885350318" data:startAngle="137.00636942675158" data:strokeWidth="2" data:value="41" data:pathOrig="M 417.7877630927534 352.0380948541317 A 196.9268292682927 196.9268292682927 0 0 1 130.41778746717364 331.8790228074063 L 183.99656185366285 288.52136482481404 A 128.00243902439024 128.00243902439024 0 0 0 370.7870460102897 301.6247616551856 L 417.7877630927534 352.0380948541317 z "></path></g><g class="apexcharts-series apexcharts-pie-series" seriesName="PaidxSocial" rel="4" data:realIndex="3"><path d="M 130.41778746717364 331.8790228074063 A 196.9268292682927 196.9268292682927 0 0 1 86.57317373107443 208.0343702153879 L 155.4975629251984 208.0223406400021 A 128.00243902439024 128.00243902439024 0 0 0 183.99656185366285 288.52136482481404 L 130.41778746717364 331.8790228074063 z " fill="rgba(228,31,7,1)" fill-opacity="1" stroke="#ffffff" stroke-opacity="1" stroke-linecap="butt" stroke-width="2" stroke-dasharray="0" class="apexcharts-pie-area apexcharts-donut-slice-3" index="0" j="3" data:angle="38.980891719745244" data:startAngle="231.01910828025476" data:strokeWidth="2" data:value="17" data:pathOrig="M 130.41778746717364 331.8790228074063 A 196.9268292682927 196.9268292682927 0 0 1 86.57317373107443 208.0343702153879 L 155.4975629251984 208.0223406400021 A 128.00243902439024 128.00243902439024 0 0 0 183.99656185366285 288.52136482481404 L 130.41778746717364 331.8790228074063 z "></path></g></g></g></g><line x1="0" y1="0" x2="567" y2="0" stroke="#b6b6b6" stroke-dasharray="0" stroke-width="1" stroke-linecap="butt" class="apexcharts-ycrosshairs"></line><line x1="0" y1="0" x2="567" y2="0" stroke="#b6b6b6" stroke-dasharray="0" stroke-width="0" stroke-linecap="butt" class="apexcharts-ycrosshairs-hidden"></line></g><g class="apexcharts-datalabels-group" transform="translate(0, 0) scale(1)" style="opacity: 1;"></g><g class="apexcharts-datalabels-group" transform="translate(0, 0) scale(1)"></g></svg><div style="" class="apexcharts-legend apexcharts-align-center apx-legend-position-bottom" style="right: 0px; position: absolute; left: 0px; top: 425px; max-height: 225px;"><div class="apexcharts-legend-series" rel="1" seriesname="Campaigns" data:collapsed="false" style="margin: 4px 5px;"><span class="apexcharts-legend-marker" rel="1" data:collapsed="false" style="height: 16px; width: 16px; left: 0px; top: 0px;"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%"><path d="M 0, 0 
+           m -7, 0 
+           a 7,7 0 1,0 14,0 
+           a 7,7 0 1,0 -14,0" fill="#4a00e5" fill-opacity="1" stroke="#ffffff" stroke-opacity="0.9" stroke-linecap="butt" stroke-width="1" stroke-dasharray="0" cx="0" cy="0" shape="circle" class="apexcharts-legend-marker apexcharts-marker apexcharts-marker-circle" style="transform: translate(50%, 50%);"></path></svg></span><span class="apexcharts-legend-text" rel="1" i="0" data:default-text="Campaigns%20-%2044" data:collapsed="false" style="color: rgb(55, 61, 63); font-size: 12px; font-weight: 400; font-family: Helvetica, Arial, sans-serif;">Campaigns - 44</span></div><div class="apexcharts-legend-series" rel="2" seriesname="Google" data:collapsed="false" style="margin: 4px 5px;"><span class="apexcharts-legend-marker" rel="2" data:collapsed="false" style="height: 16px; width: 16px; left: 0px; top: 0px;"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%"><path d="M 0, 0 
+           m -7, 0 
+           a 7,7 0 1,0 14,0 
+           a 7,7 0 1,0 -14,0" fill="#ffa201" fill-opacity="1" stroke="#ffffff" stroke-opacity="0.9" stroke-linecap="butt" stroke-width="1" stroke-dasharray="0" cx="0" cy="0" shape="circle" class="apexcharts-legend-marker apexcharts-marker apexcharts-marker-circle" style="transform: translate(50%, 50%);"></path></svg></span><span class="apexcharts-legend-text" rel="2" i="1" data:default-text="Google%20-%2055" data:collapsed="false" style="color: rgb(55, 61, 63); font-size: 12px; font-weight: 400; font-family: Helvetica, Arial, sans-serif;">Google - 55</span></div><div class="apexcharts-legend-series" rel="3" seriesname="Referrals" data:collapsed="false" style="margin: 4px 5px;"><span class="apexcharts-legend-marker" rel="3" data:collapsed="false" style="height: 16px; width: 16px; left: 0px; top: 0px;"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%"><path d="M 0, 0 
+           m -7, 0 
+           a 7,7 0 1,0 14,0 
+           a 7,7 0 1,0 -14,0" fill="#0092e4" fill-opacity="1" stroke="#ffffff" stroke-opacity="0.9" stroke-linecap="butt" stroke-width="1" stroke-dasharray="0" cx="0" cy="0" shape="circle" class="apexcharts-legend-marker apexcharts-marker apexcharts-marker-circle" style="transform: translate(50%, 50%);"></path></svg></span><span class="apexcharts-legend-text" rel="3" i="2" data:default-text="Referrals%20-%2041" data:collapsed="false" style="color: rgb(55, 61, 63); font-size: 12px; font-weight: 400; font-family: Helvetica, Arial, sans-serif;">Referrals - 41</span></div><div class="apexcharts-legend-series" rel="4" seriesname="PaidxSocial" data:collapsed="false" style="margin: 4px 5px;"><span class="apexcharts-legend-marker" rel="4" data:collapsed="false" style="height: 16px; width: 16px; left: 0px; top: 0px;"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%"><path d="M 0, 0 
+           m -7, 0 
+           a 7,7 0 1,0 14,0 
+           a 7,7 0 1,0 -14,0" fill="#e41f07" fill-opacity="1" stroke="#ffffff" stroke-opacity="0.9" stroke-linecap="butt" stroke-width="1" stroke-dasharray="0" cx="0" cy="0" shape="circle" class="apexcharts-legend-marker apexcharts-marker apexcharts-marker-circle" style="transform: translate(50%, 50%);"></path></svg></span><span class="apexcharts-legend-text" rel="4" i="3" data:default-text="Paid%20Social%20-%2017" data:collapsed="false" style="color: rgb(55, 61, 63); font-size: 12px; font-weight: 400; font-family: Helvetica, Arial, sans-serif;">Paid Social - 17</span></div></div><div class="apexcharts-tooltip apexcharts-theme-dark" style="left: 44.2437px; top: 185.2px;"><div class="apexcharts-tooltip-series-group apexcharts-tooltip-series-group-0" style="order: 1; display: none; background-color: rgb(228, 31, 7);"><span class="apexcharts-tooltip-marker" shape="circle" style="background-color: rgb(228, 31, 7); display: none;"></span><div class="apexcharts-tooltip-text" style="font-family: Helvetica, Arial, sans-serif; font-size: 12px;"><div class="apexcharts-tooltip-y-group"><span class="apexcharts-tooltip-text-y-label">Paid Social: </span><span class="apexcharts-tooltip-text-y-value">17</span></div><div class="apexcharts-tooltip-goals-group"><span class="apexcharts-tooltip-text-goals-label"></span><span class="apexcharts-tooltip-text-goals-value"></span></div><div class="apexcharts-tooltip-z-group"><span class="apexcharts-tooltip-text-z-label"></span><span class="apexcharts-tooltip-text-z-value"></span></div></div></div><div class="apexcharts-tooltip-series-group apexcharts-tooltip-series-group-1" style="order: 2; display: none; background-color: rgb(228, 31, 7);"><span class="apexcharts-tooltip-marker" shape="circle" style="background-color: rgb(228, 31, 7); display: none;"></span><div class="apexcharts-tooltip-text" style="font-family: Helvetica, Arial, sans-serif; font-size: 12px;"><div class="apexcharts-tooltip-y-group"><span class="apexcharts-tooltip-text-y-label">Paid Social: </span><span class="apexcharts-tooltip-text-y-value">17</span></div><div class="apexcharts-tooltip-goals-group"><span class="apexcharts-tooltip-text-goals-label"></span><span class="apexcharts-tooltip-text-goals-value"></span></div><div class="apexcharts-tooltip-z-group"><span class="apexcharts-tooltip-text-z-label"></span><span class="apexcharts-tooltip-text-z-value"></span></div></div></div><div class="apexcharts-tooltip-series-group apexcharts-tooltip-series-group-2" style="order: 3; display: none; background-color: rgb(228, 31, 7);"><span class="apexcharts-tooltip-marker" shape="circle" style="background-color: rgb(228, 31, 7); display: none;"></span><div class="apexcharts-tooltip-text" style="font-family: Helvetica, Arial, sans-serif; font-size: 12px;"><div class="apexcharts-tooltip-y-group"><span class="apexcharts-tooltip-text-y-label">Paid Social: </span><span class="apexcharts-tooltip-text-y-value">17</span></div><div class="apexcharts-tooltip-goals-group"><span class="apexcharts-tooltip-text-goals-label"></span><span class="apexcharts-tooltip-text-goals-value"></span></div><div class="apexcharts-tooltip-z-group"><span class="apexcharts-tooltip-text-z-label"></span><span class="apexcharts-tooltip-text-z-value"></span></div></div></div><div style="display: none;" class="apexcharts-tooltip-series-group apexcharts-tooltip-series-group-3 apexcharts-active" style="order: 4; display: flex; background-color: rgb(228, 31, 7);"><span class="apexcharts-tooltip-marker" shape="circle" style="background-color: rgb(228, 31, 7); display: none;"></span><div class="apexcharts-tooltip-text" style="font-family: Helvetica, Arial, sans-serif; font-size: 12px;"><div class="apexcharts-tooltip-y-group"><span class="apexcharts-tooltip-text-y-label">Paid Social: </span><span class="apexcharts-tooltip-text-y-value">17</span></div><div class="apexcharts-tooltip-goals-group"><span class="apexcharts-tooltip-text-goals-label"></span><span class="apexcharts-tooltip-text-goals-value"></span></div><div class="apexcharts-tooltip-z-group"><span class="apexcharts-tooltip-text-z-label"></span><span class="apexcharts-tooltip-text-z-value"></span></div></div></div></div></div></div>
+								</div>
+							</div>
+							<div class="card-body">
+								<div id="contacts-analysis"></div>
+							</div> <!-- end card body -->
+                        </div> <!-- end card -->
+					</div> <!-- end col --> 
+
+				</div>
+                <!-- end row -->
+
+                <!-- start row -->
+				<div class="row">
+
+					<div class="col-md-12 col-xl-6 d-flex">		
+						<div class="card flex-fill">
+							<div class="card-header">
+								<div class="d-flex align-items-center justify-content-between flex-wrap row-gap-3">
+									<h6 class="mb-0">Projects By Stage</h6>
+									<div class="d-flex align-items-center flex-wrap row-gap-3">
+										<div class="dropdown me-2">
+											<a class="dropdown-toggle btn btn-outline-light shadow" data-bs-toggle="dropdown"
+												href="javascript:void(0);">
+												Sales Pipeline
+											</a>
+											<div class="dropdown-menu dropdown-menu-end">
+												<a href="javascript:void(0);" class="dropdown-item">
+													Marketing Pipeline
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Sales Pipeline
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Email
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Chats
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Operational
+												</a>
+											</div>
+										</div>
+										<div class="dropdown">
+											<a class="dropdown-toggle btn btn-outline-light shadow" data-bs-toggle="dropdown"
+												href="javascript:void(0);">
+												Last 3 months
+											</a>
+											<div class="dropdown-menu dropdown-menu-end">
+												<a href="javascript:void(0);" class="dropdown-item">
+													Last 30 Days
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Last 15 Days
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Last 7 Days
+												</a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="card-body center pt-0">
+								<div id="project-stage"></div>
+                                <p class="fw-medium mb-0">This data collected based on the Projects for last 30 days</p>
+							</div> <!-- end card body -->
+                        </div> <!-- end card -->
+					</div> <!-- end col --> 
+
+                    <div class="col-md-12 col-xl-6 d-flex flex-column">	
+						<div class="card flex-fill">
+							<div class="card-header">
+								<div class="d-flex align-items-center justify-content-between flex-wrap row-gap-3">
+									<h6 class="mb-0">Leads By Stage</h6>
+									<div class="d-flex align-items-center flex-wrap row-gap-3">
+										<div class="dropdown me-2">
+											<a class="dropdown-toggle btn btn-outline-light shadow" data-bs-toggle="dropdown"
+												href="javascript:void(0);">
+												Marketing Pipeline
+											</a>
+											<div class="dropdown-menu dropdown-menu-end">
+												<a href="javascript:void(0);" class="dropdown-item">
+													Marketing Pipeline
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Sales Pipeline
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Email
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Chats
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Operational
+												</a>
+											</div>
+										</div>
+										<div class="dropdown">
+											<a class="dropdown-toggle btn btn-outline-light shadow" data-bs-toggle="dropdown"
+												href="javascript:void(0);">
+												Last 3 months
+											</a>
+											<div class="dropdown-menu dropdown-menu-end">
+												<a href="javascript:void(0);" class="dropdown-item">
+													Last 30 Days
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Last 15 Days
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Last 7 Days
+												</a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="card-body py-0">
+								<div id="last-chart"></div>
+							</div> <!-- end card body -->
+                        </div> <!-- end card -->
+
+                        <div class="card w-100">
+							<div class="card-header">
+								<div class="d-flex align-items-center justify-content-between flex-wrap row-gap-3">
+									<h6 class="mb-0">Won Deals Stage</h6>
+									<div class="d-flex align-items-center flex-wrap row-gap-3">
+										<div class="dropdown me-2">
+											<a class="dropdown-toggle btn btn-outline-light shadow" data-bs-toggle="dropdown"
+												href="javascript:void(0);">
+												Marketing Pipeline
+											</a>
+											<div class="dropdown-menu dropdown-menu-end">
+												<a href="javascript:void(0);" class="dropdown-item">
+													Marketing Pipeline
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Sales Pipeline
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Email
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Chats
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Operational
+												</a>
+											</div>
+										</div>
+										<div class="dropdown">
+											<a class="dropdown-toggle btn btn-outline-light shadow" data-bs-toggle="dropdown"
+												href="javascript:void(0);">
+												Last 3 months
+											</a>
+											<div class="dropdown-menu dropdown-menu-end">
+												<a href="javascript:void(0);" class="dropdown-item">
+													Last 30 Days
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Last 15 Days
+												</a>
+												<a href="javascript:void(0);" class="dropdown-item">
+													Last 7 Days
+												</a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="card-body py-0">
+								<div id="won-chart"></div>
+							</div> <!-- end card body -->
+                        </div> <!-- end card -->
+					</div> <!-- end col --> 
+
+				</div>
+                <!-- end row -->
+
+            </div>
+            <!-- End Content -->            
+
+            <!-- Start Footer -->
+            <footer class="footer d-block d-md-flex justify-content-between text-md-start text-center">
+               <p class="mb-md-0 mb-1">Copyright &copy; <script type="ffac23aef80493a03adde0e8-text/javascript">document.write(new Date().getFullYear())</script> <a href="javascript:void(0);" class="link-primary text-decoration-underline">CRMS</a></p>
+               <div class="d-flex align-items-center gap-2 footer-links justify-content-center justify-content-md-end">
+                  <a href="javascript:void(0);">About</a>
+                  <a href="javascript:void(0);">Terms</a>
+                  <a href="javascript:void(0);">Contact Us</a>
+               </div>
+            </footer>
+            <!-- End Footer -->
+
+        </div>
+
+        <!-- ========================
+			End Page Content
+		========================= -->
+
+		<!-- Add Canvas -->
+    <div class="offcanvas offcanvas-end offcanvas-large" tabindex="-1" id="offcanvas_add">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="mb-0">Add New Project</h5>
+            <button type="button"
+                class="btn-close custom-btn-close border p-1 me-0 d-flex align-items-center justify-content-center rounded-circle"
+                data-bs-dismiss="offcanvas" aria-label="Close">
+            </button>
+        </div>
+        <div class="offcanvas-body">
+            <form action="https://crms.dreamstechnologies.com/html/template/projects-list.html">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="mb-3">
+                            <label class="form-label">Name <span
+                                    class="text-danger">*</span></label>
+                            <input type="text" class="form-control">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label">Project ID<span
+                                    class="text-danger">*</span></label>
+                            <input type="text" class="form-control">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label">Project Type <span
+                                    class="text-danger">*</span></label>
+                            <select class="select2" data-toggle="select2">
+                                <option>Choose</option>
+                                <option>Mobile App</option>
+                                <option>Meeting</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-md-6">											
+                        <div class="mb-3">
+                            <label class="form-label">Client <span class="text-danger">*</span></label>
+                            <select class="select">
+                                <option>Select</option>
+                                <option>NovaWave LLC</option>
+                                <option>Silver Hawk</option>
+                                <option>Harbor View</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label">Category <span class="text-danger">*</span></label>
+                            <select class="select">
+                                <option>Select</option>
+                                <option>Harbor View</option>
+                                <option>LLC</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label">Project Timing <span
+                                    class="text-danger">*</span></label>
+                            <select class="select">
+                                <option>Select</option>
+                                <option>Hourly</option>
+                                <option>Weekly</option>
+                                <option>Monthly</option>
+                                <option>Less than 1 Month</option>
+                                <option>Less than 3 months</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label">Price <span class="text-danger">*</span></label>
+                            <input class="form-control" type="text">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label">Responsible Persons <span class="text-danger">*</span></label>
+                            <select class="multiple-img" multiple="multiple" data-toggle=" multiple">
+                                <option data-image="assets/img/profiles/avatar-02.jpg" selected>Robert Johnson
+                                </option>
+                                <option data-image="assets/img/users/user-01.jpg">Sharon Roy</option>
+                                <option data-image="assets/img/profiles/avatar-21.jpg">Vaughan Lewis</option>
+                                <option data-image="assets/img/profiles/avatar-23.jpg">Jessica Louise</option>
+                                <option data-image="assets/img/profiles/avatar-16.jpg">Carol Thomas</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label">Team Leader <span class="text-danger">*</span></label>
+                            <select class="multiple-img" multiple="multiple" data-toggle=" multiple">
+                                <option data-image="assets/img/profiles/avatar-19.jpg" selected>Darlee Robertson
+                                </option>
+                                <option data-image="assets/img/users/user-01.jpg">Sharon Roy</option>
+                                <option data-image="assets/img/profiles/avatar-21.jpg">Vaughan Lewis</option>
+                                <option data-image="assets/img/profiles/avatar-23.jpg">Jessica Louise</option>
+                                <option data-image="assets/img/profiles/avatar-16.jpg">Carol Thomas</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label">Start Date <span class="text-danger">*</span></label>
+                            <div class="input-group w-auto input-group-flat">
+                                <input type="text" class="form-control" data-provider="flatpickr" data-date-format="d M, Y" placeholder="dd/mm/yyyy">
+                                <span class="input-group-text">
+                                    <i class="ti ti-calendar"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label">Due Date <span class="text-danger">*</span></label>
+                            <div class="input-group w-auto input-group-flat">
+                                <input type="text" class="form-control" data-provider="flatpickr" data-date-format="d M, Y" placeholder="dd/mm/yyyy">
+                                <span class="input-group-text">
+                                    <i class="ti ti-calendar"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label">Priority</label>
+                            <select class="select">
+                                <option>Select</option>
+                                <option>High</option>
+                                <option>Low</option>
+                                <option>Medium</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                       <div class="mb-3">
+                            <label class="form-label">Status</label>
+                            <select class="select">
+                                <option>Select</option>
+                                <option>Active</option>
+                                <option>Inactive</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-md-12">
+                        <div class="mb-3">
+                            <label class="form-label">Description <span
+                                    class="text-danger">*</span></label>
+                            <textarea class="form-control" rows="3" placeholder="Description"></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center justify-content-end">
+                    <button type="button" data-bs-dismiss="offcanvas" class="btn btn-light me-2">Cancel</button>
+                    <button type="button" class="btn btn-primary"  data-bs-toggle="modal" data-bs-target="#create_success">Create New</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <!-- /Add Canvas -->
+
+    </div>
+    <!-- End Wrapper -->
+
+
+    <!-- jQuery -->
+    <script src="assets/js/jquery-3.7.1.min.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>
+
+    <!-- Bootstrap Core JS -->
+    <!-- <script src="assets/js/bootstrap.bundle.min.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>     -->
+
+    <script src="bootstrap.bundle.min.js"></script>
+
+	<!-- Simplebar JS -->
+	<script src="assets/plugins/simplebar/simplebar.min.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>
+
+	<!-- Select2 JS -->
+	<script src="assets/plugins/select2/js/select2.min.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>
+
+	<!-- Flatpickr JS -->
+    <script src="assets/plugins/flatpickr/flatpickr.min.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>
+
+    <!-- Datatable JS -->
+    <script src="assets/plugins/datatables/js/jquery.dataTables.min.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>
+    <script src="assets/plugins/datatables/js/dataTables.bootstrap5.min.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>
+
+	<!-- Daterangepicker JS -->
+	<script src="assets/js/moment.min.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>
+	<script src="assets/plugins/daterangepicker/daterangepicker.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>
+
+	<!-- Apexchart JS -->
+	<script src="assets/plugins/apexchart/apexcharts.min.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>
+	<script src="assets/plugins/apexchart/chart-data.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>
+	
+	<!-- Custom Json Js -->	
+	<script src="assets/json/recent-project.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>
+
+    <!-- Main JS -->
+    <script src="assets/js/script.js" type="ffac23aef80493a03adde0e8-text/javascript"></script>
+
+<script src="../../cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="ffac23aef80493a03adde0e8-|49" defer></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"3ca157e612a14eccbb30cf6db6691c29","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+
+<!-- Mirrored from crms.dreamstechnologies.com/html/template/project-dashboard.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 06 Nov 2025 05:11:07 GMT -->
+</html>
